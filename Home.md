@@ -6,7 +6,7 @@
    &lt;context:include-filter type="annotation" expression="org.springframework.stereotype.Controller"/>  
    &lt;context:include-filter type="annotation" expression="org.springframework.web.bind.annotation.ControllerAdvice"/>
 &lt;/contect:component-scan>  
-告诉springmvc只初始化添加了@Controller和@ControllerAdvice的注解：@ControllerAdvice的注解表示
+告诉springmvc只初始化添加了@Controller和@ControllerAdvice的注解：@ControllerAdvice的注解相当于对所有使用@Controller的bean加了一个切面，可以用于捕捉异常，将异常进行分类规范处理。
 
 
    
